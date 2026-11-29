@@ -8,18 +8,25 @@
       "**/.git/**",
       "**/.playwright-mcp/**",
       "README.md",
-      "LICENSE"
+      "LICENSE",
+      "seo/**"
     ],
     "headers": [
       {
         "source": "/.well-known/apple-app-site-association",
         "headers": [
-          { "key": "Content-Type", "value": "application/json" }
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
         ]
       }
     ],
     "rewrites": [
-      { "source": "/moneypot/**", "destination": "/index.html" }
+      {
+        "source": "/moneypot/**",
+        "destination": "/index.html"
+      }
     ],
     "cleanUrls": true
   }

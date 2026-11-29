@@ -1,0 +1,335 @@
+{
+ "collected": "2026-11-29",
+ "source": "Apple iTunes customer reviews RSS, US storefront, most recent pages, 1-2 star only",
+ "themes": [
+  "subscription_cost",
+  "lost_data",
+  "bank_sync",
+  "receipt_scan",
+  "crash_bug",
+  "ads",
+  "manual_entry",
+  "privacy",
+  "support",
+  "widget",
+  "net_worth",
+  "complicated"
+ ],
+ "apps": {
+  "rocket-money": {
+   "name": "Rocket Money",
+   "store_id": 1130616675,
+   "rating": 4.47,
+   "ratings_count": 411203,
+   "low_star_sample": 170,
+   "theme_counts": {
+    "subscription_cost": 94,
+    "lost_data": 7,
+    "bank_sync": 26,
+    "receipt_scan": 0,
+    "crash_bug": 3,
+    "ads": 23,
+    "manual_entry": 7,
+    "privacy": 0,
+    "support": 10,
+    "widget": 0,
+    "net_worth": 1,
+    "complicated": 8
+   },
+   "quotes": {
+    "subscription_cost": "Website says you can see subscriptions for free. Need premium to have app cancel for you. Can’t get past signing up for a free trial or paying a fee in the app.",
+    "bank_sync": "If your bank into. Their list they can’t help you. Mine is a federal credit union and it is t on their list.  Worthless to me.",
+    "crash_bug": "There’s something really wrong with this app. It kept recurring one-time bill payments and other transactions like x50? Very confusing and their AI ain’t worth it. lol",
+    "ads": "I still can’t find where you cancel subscriptions",
+    "support": "It should be easier to get online support.",
+    "complicated": "Does not accurately account for income deposits and withdrawals. I find myself vetting through to figure out what’s really goin on with my finances. This app ain’t it."
+   }
+  },
+  "ynab": {
+   "name": "YNAB",
+   "store_id": 1010865877,
+   "rating": 4.79,
+   "ratings_count": 62306,
+   "low_star_sample": 76,
+   "theme_counts": {
+    "subscription_cost": 20,
+    "lost_data": 2,
+    "bank_sync": 14,
+    "receipt_scan": 1,
+    "crash_bug": 2,
+    "ads": 0,
+    "manual_entry": 6,
+    "privacy": 3,
+    "support": 6,
+    "widget": 0,
+    "net_worth": 2,
+    "complicated": 12
+   },
+   "quotes": {
+    "subscription_cost": "You have to pay to use this app. I don’t know why the reviews don’t mention that.  why would I want to pay for an app that’s meant to help me save money.",
+    "bank_sync": "This app used to be great for tracking spending and making a budget but it now takes 12-24 hours to sync transactions.",
+    "privacy": "This app used to be great for tracking spending and making a budget but it now takes 12-24 hours to sync transactions.",
+    "complicated": "Basic idea is good. But how the app actually manages your credits, income, transfers within your savings account is the biggest headache"
+   }
+  },
+  "empower": {
+   "name": "Empower",
+   "store_id": 1001257338,
+   "rating": 4.78,
+   "ratings_count": 429064,
+   "low_star_sample": 167,
+   "theme_counts": {
+    "subscription_cost": 2,
+    "lost_data": 8,
+    "bank_sync": 16,
+    "receipt_scan": 0,
+    "crash_bug": 25,
+    "ads": 0,
+    "manual_entry": 8,
+    "privacy": 2,
+    "support": 20,
+    "widget": 3,
+    "net_worth": 6,
+    "complicated": 5
+   },
+   "quotes": {
+    "lost_data": "After initially setting up the account I forgot my password, and after that was not able to reset it and log back in despite following their instructions for doing so",
+    "bank_sync": "Won’t interface with my bank, they can’t seem to fix it, and they don’t respond to inquiries. Use something else.",
+    "crash_bug": "Very glitchy, have to back out of tabs and retry them to get them to work properly",
+    "manual_entry": "This was set up without my approval by Kennedy Center and taking 7% from my check. Withdrawal fees insane!",
+    "support": "Support is slow and not helpful. Very buggy app and transactions will break randomly. When I bring it up, they will not address it in a timely manner",
+    "widget": "When are y’all gonna fix the widgets or y’all just gave up despite repeated requests?",
+    "net_worth": "Selection of investment options are not desirable. Looking forward of improvement on investment options.",
+    "complicated": "Don’t think the interface is up to modern standard. It is clunky, heavy, difficult to use and find transactions."
+   }
+  },
+  "monarch": {
+   "name": "Monarch",
+   "store_id": 1459319842,
+   "rating": 4.89,
+   "ratings_count": 120392,
+   "low_star_sample": 78,
+   "theme_counts": {
+    "subscription_cost": 30,
+    "lost_data": 6,
+    "bank_sync": 20,
+    "receipt_scan": 0,
+    "crash_bug": 7,
+    "ads": 1,
+    "manual_entry": 8,
+    "privacy": 7,
+    "support": 16,
+    "widget": 0,
+    "net_worth": 0,
+    "complicated": 3
+   },
+   "quotes": {
+    "subscription_cost": "If I could give no stars I would. I deleted the app and canceled the free trail but was still charged by these guys. Literally terrible help with budgeting taking my money when I cancelled",
+    "lost_data": "If I could give no stars I would. I deleted the app and canceled the free trail but was still charged by these guys. Literally terrible help with budgeting taking my money when I cancelled",
+    "bank_sync": "Transactions would not sync automatically, had to enter many manually. No way to know if totals are accurate without cross checking all transactions therefore rendering the app useless to me.",
+    "crash_bug": "Severely degraded responsiveness recently, pages unexpectedly going back and losing data, buttons need to be clicked 5 times to load",
+    "manual_entry": "Transactions would not sync automatically, had to enter many manually. No way to know if totals are accurate without cross checking all transactions therefore rendering the app useless to me.",
+    "privacy": "They sell data DO NOT USE CHECK THE PRIVACY POLICY FOR PROOF",
+    "support": "Love this app, but it’s disappointing that it is not updated or optimized for the iPhone duo. Will be unsubscribing unless there is a future update"
+   }
+  },
+  "copilot": {
+   "name": "Copilot",
+   "store_id": 1447330651,
+   "rating": 4.75,
+   "ratings_count": 31150,
+   "low_star_sample": 82,
+   "theme_counts": {
+    "subscription_cost": 23,
+    "lost_data": 4,
+    "bank_sync": 20,
+    "receipt_scan": 0,
+    "crash_bug": 14,
+    "ads": 0,
+    "manual_entry": 5,
+    "privacy": 7,
+    "support": 29,
+    "widget": 0,
+    "net_worth": 1,
+    "complicated": 3
+   },
+   "quotes": {
+    "subscription_cost": "Quite disappointing there’s still no iPhone Duo support a month after the phone came out. For an app with a subscription it should be better maintained.",
+    "bank_sync": "Useless app. This is supposed to be an app that gives you a snapshot of your finances and the connection to Schwab accounts (and probably others) via plaid has been down for months!!",
+    "crash_bug": "Unfortunately I could only link my Chase accounts. Tried two other institutions and glitched on both on two different days. For an expensive app I expect more. Cancelled my trial immediately.",
+    "manual_entry": "No X Money integration, each transaction must be manually entered",
+    "privacy": "I have not had this app installed for about a year. When looking at my bank app it said copilot had accessed my account details 32 times in the last month alone. This is massively invasive.",
+    "support": "Quite disappointing there’s still no iPhone Duo support a month after the phone came out. For an app with a subscription it should be better maintained.",
+    "complicated": "App not optimized for duo and using it on a closed screen without optimization is challenging and clunky"
+   }
+  },
+  "goodbudget": {
+   "name": "Goodbudget Budget Planner",
+   "store_id": 471112395,
+   "rating": 4.63,
+   "ratings_count": 13566,
+   "low_star_sample": 121,
+   "theme_counts": {
+    "subscription_cost": 26,
+    "lost_data": 14,
+    "bank_sync": 24,
+    "receipt_scan": 0,
+    "crash_bug": 22,
+    "ads": 1,
+    "manual_entry": 12,
+    "privacy": 4,
+    "support": 10,
+    "widget": 0,
+    "net_worth": 0,
+    "complicated": 20
+   },
+   "quotes": {
+    "subscription_cost": "They suck they literally charged me after I cancelled my subscription way before the next billing date",
+    "lost_data": "Tried to recover data but when I signed in on a desktop it was very out of date",
+    "bank_sync": "App and desktop are not correctly syncing across multiple devices, please fix.",
+    "crash_bug": "I’m assuming there was an update to the app recently because now I cannot enter in my debt payments. Please fix.",
+    "manual_entry": "I’m assuming there was an update to the app recently because now I cannot enter in my debt payments. Please fix.",
+    "privacy": "In a budget app saturated market, I don’t know why this app needs to collect so much personal information. Developer should clearly explain what is being used and for what purposes.",
+    "support": "I just downloaded the app I don’t like to continue. It’s strange where to go and how to cancel?",
+    "complicated": "It is more complicated than it needs to be I’m not going to be on for something that is forcing me to budget weekly monthly bi monthly tri yearly"
+   }
+  },
+  "pocketguard": {
+   "name": "PocketGuard",
+   "store_id": 949414211,
+   "rating": 4.58,
+   "ratings_count": 7689,
+   "low_star_sample": 141,
+   "theme_counts": {
+    "subscription_cost": 59,
+    "lost_data": 11,
+    "bank_sync": 42,
+    "receipt_scan": 0,
+    "crash_bug": 16,
+    "ads": 2,
+    "manual_entry": 5,
+    "privacy": 3,
+    "support": 28,
+    "widget": 0,
+    "net_worth": 4,
+    "complicated": 7
+   },
+   "quotes": {
+    "subscription_cost": "Even when I canceled they keep charging, support is helping",
+    "lost_data": "For the last month all the transactions will disappear then a day or two later they will just reappear. It’s been doing this for a month or two. About to give up on the app.",
+    "bank_sync": "This software is garbage. It fails to connect either several financial institutions. Therefore, it is worthless.",
+    "crash_bug": "This app is way more worse than two years ago. A lot of issues including not able to set my default not counting credit card payment, reset all my previous split transactions",
+    "ads": "Had to use trial but then first two banks I tried to connect failed.",
+    "manual_entry": "Liked the trial enough to pay for a year. But in the week since entries are disappearing leaving me to have to go through the app and re-enter/sort bills more than once.",
+    "support": "Even when I canceled they keep charging, support is helping"
+   }
+  },
+  "expensify": {
+   "name": "Expensify",
+   "store_id": 471713959,
+   "rating": 4.63,
+   "ratings_count": 158655,
+   "low_star_sample": 209,
+   "theme_counts": {
+    "subscription_cost": 20,
+    "lost_data": 5,
+    "bank_sync": 16,
+    "receipt_scan": 42,
+    "crash_bug": 38,
+    "ads": 0,
+    "manual_entry": 17,
+    "privacy": 5,
+    "support": 14,
+    "widget": 0,
+    "net_worth": 0,
+    "complicated": 18
+   },
+   "quotes": {
+    "subscription_cost": "This company will rip you off. Got annual account and couldn’t cancel so stuck for the rest of the year",
+    "lost_data": "App updated and lost all of my expenses, costing me time and money as a result.",
+    "bank_sync": "Very unreliable I always have to go directly to the website",
+    "receipt_scan": "Loses receipts because it gets stuck or it shows it is uploading but never does.",
+    "crash_bug": "Just fire the product manager, the UX and UI designer and start from scratch. I can recall something as confusing, buggy and generally poorly designed as this “thing”",
+    "manual_entry": "The changes are not helpful. This is too confusing to just enter simple receipts",
+    "support": "It takes 3-5 minutes for the expenses and reports to load. It’s so slow it’s basically unusable.",
+    "complicated": "Just fire the product manager, the UX and UI designer and start from scratch. I can recall something as confusing, buggy and generally poorly designed as this “thing”"
+   }
+  },
+  "everydollar": {
+   "name": "EveryDollar",
+   "store_id": 942571931,
+   "rating": 4.73,
+   "ratings_count": 84280,
+   "low_star_sample": 119,
+   "theme_counts": {
+    "subscription_cost": 29,
+    "lost_data": 4,
+    "bank_sync": 15,
+    "receipt_scan": 0,
+    "crash_bug": 9,
+    "ads": 3,
+    "manual_entry": 16,
+    "privacy": 5,
+    "support": 15,
+    "widget": 1,
+    "net_worth": 0,
+    "complicated": 6
+   },
+   "quotes": {
+    "subscription_cost": "Continually drops bank connections and no refund offered after 30 days. If you download, don’t shell out the $80 to link banks.",
+    "bank_sync": "App rarely connects with transactions. They need to fix this. I am a big supporter of Ramsey products and this just is cheap",
+    "crash_bug": "The budgeting app has crashed in the month of October. Please fix promptly. Thanks",
+    "manual_entry": "Nothing will load as I’m trying to enter an items on my budget sheet and if it does load, it doesn’t do my updates and it glitches",
+    "support": "App rarely connects with transactions. They need to fix this. I am a big supporter of Ramsey products and this just is cheap",
+    "complicated": "Wish I could do 0 stars do NOT use this app if you want to budget"
+   }
+  },
+  "monefy": {
+   "name": "Monefy",
+   "store_id": 1212024409,
+   "rating": 4.72,
+   "ratings_count": 6829,
+   "low_star_sample": 83,
+   "theme_counts": {
+    "subscription_cost": 28,
+    "lost_data": 6,
+    "bank_sync": 8,
+    "receipt_scan": 0,
+    "crash_bug": 5,
+    "ads": 9,
+    "manual_entry": 4,
+    "privacy": 1,
+    "support": 8,
+    "widget": 0,
+    "net_worth": 0,
+    "complicated": 4
+   },
+   "quotes": {
+    "subscription_cost": "Tricked me into trying the product at no cost for a short period and charged the yearly subscription. Stay away.",
+    "lost_data": "I lost my data twice. Now app just doesnot open, its stack on splash screen. Worst!",
+    "bank_sync": "Description was not clear and you can't view anything without first paying. Not at all what I was looking for. I would like a refund.",
+    "crash_bug": "It seems that this app updated on my IPhone 8, iOS 14.7.1 and it stucks on loading!!! Please help, there’s enormous amount of info!!!",
+    "ads": "Soooo many ads, it’s impossible to use this app without paying",
+    "support": "This app is not worth it for the premium subscription. It’s hard to navigate and there’s no customer service or support.",
+    "complicated": "It is just too cumbersome to add an account then it is next to impossible to add on wasted my money and canceled the subscription"
+   }
+  }
+ },
+ "overall": {
+  "low_star_sample": 2121,
+  "theme_counts": {
+   "subscription_cost": 518,
+   "lost_data": 151,
+   "bank_sync": 334,
+   "receipt_scan": 185,
+   "crash_bug": 259,
+   "ads": 96,
+   "manual_entry": 156,
+   "privacy": 84,
+   "support": 232,
+   "widget": 8,
+   "net_worth": 41,
+   "complicated": 125
+  }
+ }
+}
