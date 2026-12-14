@@ -74,7 +74,18 @@ PROBLEMS = [
          steps=["Set a single monthly budget for the whole month.", "Let auto-categorize sort expenses.", "Check the progress ring once a day.", "Add savings, gold or crypto once to see net worth."],
          features=["budget", "categories", "networth"], honest=False),
 ]
-QUOTE_OK = {"bank_sync": re.compile(r"bank|sync|connect", re.I), "subscription_cost": re.compile(r"subscri|pay|price|trial|cancel", re.I), "lost_data": re.compile(r"lost|data|deleted|expenses", re.I), "manual_entry": re.compile(r"enter|manual|typ", re.I), "complicated": re.compile(r"confus|complicat|clunky|hard", re.I)}
+# Problem-page quotes are picked per theme by hand: first-match selection with
+# substring regexes put a billing review on the lost-data page ("deleted the
+# app") and a payroll review on the typing page ("Kennedy Center" ~ "enter").
+# The build fails if a pick does not match its theme on word boundaries.
+PROBLEM_QUOTE_APP = {"bank_sync": "empower", "subscription_cost": "rocket-money", "lost_data": "expensify", "manual_entry": "copilot", "complicated": "empower"}
+QUOTE_OK = {"bank_sync": re.compile(r"\b(bank|sync\w*|connect\w*)\b", re.I), "subscription_cost": re.compile(r"\b(subscri\w*|pay\w*|premium|trial|fee|cancel\w*)\b", re.I), "lost_data": re.compile(r"\b(lost|lose|losing|disappear\w*|wiped|recover\w*)\b", re.I), "manual_entry": re.compile(r"\b(enter\w*|manual\w*|typ\w*)\b", re.I), "complicated": re.compile(r"\b(confus\w*|complicat\w*|clunky|difficult|hard)\b", re.I)}
+# Verbatim reviews that read wrong out of context: garbled, or "support is
+# helping" which reads as praise inside a 1-star review.
+QUOTE_SKIP = ("If your bank into", "support is helping")
+
+def alt_quote(a):
+    return next((q for q in a["quotes"].values() if not any(s in q for s in QUOTE_SKIP)), None)
 # which app each problem page pulls its stats from (largest relevant sample)
 PROBLEM_STAT_APP = {"bank_sync": "pocketguard", "subscription_cost": "rocket-money", "lost_data": "goodbudget", "manual_entry": "expensify", "complicated": "goodbudget"}
 
@@ -193,10 +204,11 @@ def build_problem(p):
     why = p["why"].format(n=SAMPLE, c=tot_c)
     path = f"/problems/{p['slug']}"
     steps = "".join(f"<li>{e(s)}</li>" for s in p["steps"])
-    q = None
-    for slug, app in APPS.items():
-        if p["theme"] in app["quotes"] and QUOTE_OK[p["theme"]].search(app["quotes"][p["theme"]]) and "password" not in app["quotes"][p["theme"]].lower():
-            q = (app["name"], app["quotes"][p["theme"]]); break
+    src = PROBLEM_QUOTE_APP[p["theme"]]
+    text = APPS[src]["quotes"][p["theme"]]
+    if not QUOTE_OK[p["theme"]].search(text) or any(s in text for s in QUOTE_SKIP):
+        raise SystemExit(f"quote for {p['slug']} is off-topic or unclear: {text}")
+    q = (APPS[src]["name"], text)
     quote = f'<blockquote>"{e(q[1])}"<cite>1 or 2 star App Store review of {e(q[0])}</cite></blockquote>' if q else ""
     honest = f"<p><strong>Trade-off, stated plainly.</strong> {e(HONEST)}</p>" if p["honest"] else ""
     body = f"""<h2>Why this keeps happening</h2><p>{e(why)}</p>{quote}
@@ -217,7 +229,7 @@ def build_alt(slug, c):
     answer = f"The best {name} alternative depends on why you are leaving. If it is bank connections, subscriptions or complexity, MoneyPot is a lighter option: scan receipts, one monthly budget, net worth with gold and crypto, no bank login. If you rely on {c['good']}, stay with {name}."
     body = f"""<h2>Why people look for a {e(name)} alternative</h2>
 <p>We read {n} recent 1 and 2 star US App Store reviews of {e(name)}. The most frequent topics, by keyword match, were: {e(top_txt)}.</p>
-{"<blockquote>" + chr(34) + e(next(iter(a["quotes"].values()))) + chr(34) + "<cite>1 or 2 star App Store review of " + e(name) + "</cite></blockquote>" if a["quotes"] else ""}
+{"<blockquote>" + chr(34) + e(alt_quote(a)) + chr(34) + "<cite>1 or 2 star App Store review of " + e(name) + "</cite></blockquote>" if alt_quote(a) else ""}
 <h2>{e(name)} vs MoneyPot</h2>
 <table class="seo-table"><thead><tr><th></th><th>{e(name)}</th><th>MoneyPot</th></tr></thead><tbody>
 <tr><td>What it is</td><td>{e(c['kind'])}</td><td>Friendly money manager and net worth tracker for iPhone</td></tr>

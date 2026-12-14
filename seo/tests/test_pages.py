@@ -113,6 +113,30 @@ class SeoPages(unittest.TestCase):
         # through sitemap.xml and get no link equity from the homepage.
         self.assertRegex((ROOT / "index.html").read_text(), r'<a href="/?guides/">Guides</a>')
 
+    def test_problem_quotes_are_on_topic(self):
+        # First-match selection with substring regexes put a billing review on
+        # the lost-data page ("deleted the app") and a payroll review on the
+        # typing page ("Kennedy Center" matched "enter"). Word boundaries only.
+        topic = {
+            "expense-tracker-without-bank-linking": r"\b(bank|sync\w*|connect\w*)\b",
+            "budget-app-without-subscription-paywall": r"\b(subscri\w*|pay\w*|premium|trial|fee|cancel\w*)\b",
+            "stop-losing-budget-data": r"\b(lost|lose|losing|disappear\w*|wiped|recover\w*)\b",
+            "track-expenses-without-typing": r"\b(enter\w*|manual\w*|typ\w*)\b",
+            "simple-budget-app-not-complicated": r"\b(confus\w*|complicat\w*|clunky|difficult|hard)\b",
+        }
+        for slug, rx in topic.items():
+            h = (ROOT / "problems" / f"{slug}.html").read_text()
+            m = re.search(r'<blockquote>"(.*?)"<cite>', h, re.S)
+            self.assertIsNotNone(m, slug)
+            self.assertRegex(m.group(1).lower(), rx, slug)
+
+    def test_unclear_quotes_are_not_shown(self):
+        # Verbatim but unreadable or reads as praise in a 1-star context.
+        for f in self.files:
+            h = f.read_text()
+            self.assertNotIn("If your bank into", h, f)
+            self.assertNotIn("support is helping", h, f)
+
     def test_robots_points_to_sitemap(self):
         self.assertIn("Sitemap: " + BASE + "/sitemap.xml", (ROOT / "robots.txt").read_text())
 
