@@ -5,6 +5,9 @@
     "ignore": [
       "firebase.json",
       ".firebaserc",
+      ".gitignore",
+      "**/.DS_Store",
+      ".firebase/**",
       "**/.git/**",
       "**/.playwright-mcp/**",
       "README.md",

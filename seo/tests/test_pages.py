@@ -1,4 +1,4 @@
-import re, unittest, subprocess, sys
+import json, re, unittest, subprocess, sys
 from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 BASE = "https://moneypot.web.app"
@@ -136,6 +136,14 @@ class SeoPages(unittest.TestCase):
             h = f.read_text()
             self.assertNotIn("If your bank into", h, f)
             self.assertNotIn("support is helping", h, f)
+
+    def test_hosting_does_not_publish_repo_dotfiles(self):
+        # firebase.json replaces Firebase's default "**/.*" ignore, so
+        # /.gitignore was served publicly. Keep repo files off the site.
+        ignore = json.loads((ROOT / "firebase.json").read_text())["hosting"]["ignore"]
+        for pattern in (".gitignore", "**/.DS_Store", ".firebase/**"):
+            self.assertIn(pattern, ignore)
+        self.assertNotIn("**/.*", ignore)  # .well-known/apple-app-site-association must stay public
 
     def test_robots_points_to_sitemap(self):
         self.assertIn("Sitemap: " + BASE + "/sitemap.xml", (ROOT / "robots.txt").read_text())
