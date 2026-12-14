@@ -1,3 +1,4 @@
 .DS_Store
 .firebase/
 .playwright-mcp/
+__pycache__/

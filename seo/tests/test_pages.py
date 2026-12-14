@@ -65,6 +65,49 @@ class SeoPages(unittest.TestCase):
             self.assertNotIn("moneypot syncs with your bank", h)
             self.assertNotIn("connect your bank to moneypot", h)
 
+    def test_mobile_nav_is_reachable(self):
+        # Below 720px style.css hides .navbar-menu off-screen; only the
+        # toggle (driven by js/main.js) can open it. Without them the
+        # Guides/Contact/Download links are unreachable on phones.
+        for f in self.files:
+            h = f.read_text()
+            self.assertIn('id="navbarMenu"', h, f)
+            self.assertRegex(h, r'<button class="navbar-toggle" id="navbarToggle"[^>]*aria-controls="navbarMenu"', f)
+            self.assertIn('<script src="/js/main.js" defer></script>', h, f)
+
+    def test_no_fixed_navbar_offset(self):
+        # The navbar is position: sticky (in flow), so .seo-main must not
+        # reserve room for a fixed bar; 112px left a blank gap under it.
+        css = (ROOT / "css/seo.css").read_text()
+        m = re.search(r"\.seo-main\{[^}]*padding:(\d+)px", css)
+        self.assertIsNotNone(m)
+        self.assertLessEqual(int(m.group(1)), 48)
+
+    def test_table_cells_do_not_collapse(self):
+        # overflow-wrap:anywhere on .seo-main shrinks a cell's min-content
+        # width to one letter, so on phones the label column rendered as
+        # "W h at it is". Cells need break-word, which keeps word widths.
+        css = (ROOT / "css/seo.css").read_text()
+        m = re.search(r"\.seo-table th,\.seo-table td\{[^}]*overflow-wrap:break-word", css)
+        self.assertIsNotNone(m, "seo-table cells must use overflow-wrap:break-word")
+
+    def test_ranked_list_has_no_second_number(self):
+        # Rank headings already read "1. Name"; the list marker must be off.
+        # ".seo-main ol" (0,1,1) beat ".seo-rank" (0,1,0), so phones showed
+        # "2.  2. Monefy". The rule needs at least the same specificity.
+        css = (ROOT / "css/seo.css").read_text()
+        self.assertRegex(css, r"\.seo-main \.seo-rank\{[^}]*list-style:none")
+        ranked = [f for f in self.files if 'class="seo-rank"' in f.read_text()]
+        self.assertTrue(ranked)
+        for f in ranked:
+            self.assertRegex(f.read_text(), r'<ol class="seo-rank"><li><h3>1\. ')
+
+    def test_body_links_look_like_links(self):
+        # style.css resets anchors to inherit color with no underline, so the
+        # guide lists read as plain text on phones. Article links need a cue.
+        css = (ROOT / "css/seo.css").read_text()
+        self.assertRegex(css, r"\.seo-main article a:not\(\.seo-btn\)\{[^}]*text-decoration:underline")
+
     def test_robots_points_to_sitemap(self):
         self.assertIn("Sitemap: " + BASE + "/sitemap.xml", (ROOT / "robots.txt").read_text())
 

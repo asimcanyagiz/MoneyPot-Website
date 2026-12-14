@@ -148,12 +148,14 @@ def head(title, desc, path, extra=""):
 
 NAV = """<nav class="navbar"><div class="container navbar-container">
 <a href="/" class="navbar-brand" aria-label="MoneyPot home"><img src="/Assets/appicon.png" alt="MoneyPot app icon" class="navbar-logo" width="40" height="40"><span class="navbar-name">MoneyPot</span></a>
-<div class="navbar-menu"><a href="/" class="navbar-link">Home</a><a href="/guides/" class="navbar-link">Guides</a><a href="/contact" class="navbar-link">Contact</a>
-<a href="%s" class="navbar-cta">Download</a></div></div></nav>
+<div class="navbar-menu" id="navbarMenu"><a href="/" class="navbar-link">Home</a><a href="/guides/" class="navbar-link">Guides</a><a href="/contact" class="navbar-link">Contact</a>
+<a href="%s" class="navbar-cta seo-btn">Download</a></div>
+<button class="navbar-toggle" id="navbarToggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="navbarMenu"><span class="navbar-toggle-icon"></span></button></div></nav>
 """ % STORE
 
 FOOT = """<footer class="footer"><div class="container"><nav class="footer-links" aria-label="Footer"><a href="/guides/">Guides</a><a href="/privacy">Privacy Policy</a><a href="/terms">Terms of Service</a><a href="/contact">Contact</a></nav>
 <p class="footer-copyright">&copy; 2026 MoneyPot. Made with a fox by appskies.</p></div></footer>
+<script src="/js/main.js" defer></script>
 </body></html>
 """
 
@@ -283,13 +285,13 @@ def LINKS_FOR(path):
     return [x for x in LINKS.get("all", []) if x[0] != path][:6]
 
 CSS = """/* SEO page extras, layered on style.css */
-.seo-main{max-width:760px;padding:112px 20px 64px}
+.seo-main{max-width:760px;padding:32px 20px 64px}
 .seo-main h1{font-size:clamp(1.9rem,4vw,2.6rem);line-height:1.15;margin:0 0 16px}
 .seo-main h2{margin:36px 0 12px}
 .seo-answer{font-size:1.15rem;background:var(--fox-soft);border-radius:16px;padding:18px 20px;margin:0 0 24px}
 .seo-note{font-size:.85rem;color:var(--ink-soft);margin-top:32px}
 .seo-table{width:100%;border-collapse:collapse;margin:16px 0}
-.seo-table th,.seo-table td{border:1px solid var(--line);padding:10px 12px;text-align:left;vertical-align:top}
+.seo-table th,.seo-table td{border:1px solid var(--line);padding:10px 12px;text-align:left;vertical-align:top;overflow-wrap:break-word}
 .seo-table th{background:var(--surface-warm)}
 .seo-cta{display:flex;gap:20px;align-items:center;background:var(--sage-soft);border-radius:20px;padding:20px;margin:32px 0}
 .seo-cta img{flex:none;height:auto}
@@ -299,7 +301,8 @@ CSS = """/* SEO page extras, layered on style.css */
 blockquote{border-left:4px solid var(--fox);margin:16px 0;padding:4px 16px;color:var(--ink-soft)}
 blockquote cite{display:block;font-size:.85rem;margin-top:6px}
 .seo-main{overflow-wrap:anywhere}\n.seo-main ul,.seo-main ol{padding-left:22px;list-style:revert}\n.seo-links{padding-left:20px}
-.seo-rank{padding-left:0;list-style:none}
+.seo-main article a:not(.seo-btn){color:var(--fox-deep);text-decoration:underline;text-underline-offset:3px}
+.seo-main .seo-rank{padding-left:0;list-style:none}
 .seo-rank li{border:1px solid var(--line);border-radius:16px;padding:4px 20px;margin:12px 0;background:var(--surface)}
 @media(max-width:520px){.seo-cta{flex-direction:column;text-align:center}}
 """
