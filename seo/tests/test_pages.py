@@ -108,6 +108,11 @@ class SeoPages(unittest.TestCase):
         css = (ROOT / "css/seo.css").read_text()
         self.assertRegex(css, r"\.seo-main article a:not\(\.seo-btn\)\{[^}]*text-decoration:underline")
 
+    def test_homepage_links_to_guides_hub(self):
+        # Without an internal link from / the SEO pages are only discoverable
+        # through sitemap.xml and get no link equity from the homepage.
+        self.assertRegex((ROOT / "index.html").read_text(), r'<a href="/?guides/">Guides</a>')
+
     def test_robots_points_to_sitemap(self):
         self.assertIn("Sitemap: " + BASE + "/sitemap.xml", (ROOT / "robots.txt").read_text())
 
