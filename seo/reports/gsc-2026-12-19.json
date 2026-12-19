@@ -1,0 +1,313 @@
+{
+ "window": [
+  "2026-11-19",
+  "2026-12-16"
+ ],
+ "rows": [
+  {
+   "keys": [
+    "money pot app",
+    "https://moneypot.web.app/"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 6
+  },
+  {
+   "keys": [
+    "moneypot app",
+    "https://moneypot.web.app/"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 8
+  },
+  {
+   "keys": [
+    "site:web.app",
+    "https://moneypot.web.app/"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 5
+  }
+ ],
+ "pages": [
+  {
+   "keys": [
+    "https://moneypot.web.app/"
+   ],
+   "clicks": 0,
+   "impressions": 5,
+   "ctr": 0,
+   "position": 6.6
+  }
+ ],
+ "sitemaps": [
+  {
+   "path": "https://moneypot.web.app/sitemap.xml",
+   "lastSubmitted": "2026-12-14T19:53:19.631Z",
+   "isPending": true,
+   "isSitemapsIndex": false,
+   "warnings": "0",
+   "errors": "0"
+  }
+ ],
+ "inspections": {
+  "https://moneypot.web.app/": {
+   "verdict": "PASS",
+   "coverageState": "Submitted and indexed",
+   "lastCrawlTime": "2026-12-14T18:54:51Z",
+   "googleCanonical": "https://moneypot.web.app/"
+  },
+  "https://moneypot.web.app/contact": {
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "lastCrawlTime": null,
+   "googleCanonical": null
+  },
+  "https://moneypot.web.app/privacy": {
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "lastCrawlTime": null,
+   "googleCanonical": null
+  },
+  "https://moneypot.web.app/terms": {
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "lastCrawlTime": null,
+   "googleCanonical": null
+  },
+  "https://moneypot.web.app/alternatives/copilot-alternative": {
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "lastCrawlTime": null,
+   "googleCanonical": null
+  },
+  "https://moneypot.web.app/alternatives/empower-alternative": {
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "lastCrawlTime": null,
+   "googleCanonical": null
+  },
+  "https://moneypot.web.app/alternatives/everydollar-alternative": {
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "lastCrawlTime": null,
+   "googleCanonical": null
+  },
+  "https://moneypot.web.app/alternatives/expensify-alternative": {
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "lastCrawlTime": null,
+   "googleCanonical": null
+  },
+  "https://moneypot.web.app/alternatives/goodbudget-alternative": {
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "lastCrawlTime": null,
+   "googleCanonical": null
+  },
+  "https://moneypot.web.app/alternatives/monarch-alternative": {
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "lastCrawlTime": null,
+   "googleCanonical": null
+  },
+  "https://moneypot.web.app/alternatives/monefy-alternative": {
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "lastCrawlTime": null,
+   "googleCanonical": null
+  },
+  "https://moneypot.web.app/alternatives/moneypot-vs-copilot": {
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "lastCrawlTime": null,
+   "googleCanonical": null
+  },
+  "https://moneypot.web.app/alternatives/moneypot-vs-empower": {
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "lastCrawlTime": null,
+   "googleCanonical": null
+  },
+  "https://moneypot.web.app/alternatives/moneypot-vs-everydollar": {
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "lastCrawlTime": null,
+   "googleCanonical": null
+  },
+  "https://moneypot.web.app/alternatives/moneypot-vs-expensify": {
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "lastCrawlTime": null,
+   "googleCanonical": null
+  },
+  "https://moneypot.web.app/alternatives/moneypot-vs-goodbudget": {
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "lastCrawlTime": null,
+   "googleCanonical": null
+  },
+  "https://moneypot.web.app/alternatives/moneypot-vs-monarch": {
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "lastCrawlTime": null,
+   "googleCanonical": null
+  },
+  "https://moneypot.web.app/alternatives/moneypot-vs-monefy": {
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "lastCrawlTime": null,
+   "googleCanonical": null
+  },
+  "https://moneypot.web.app/alternatives/moneypot-vs-pocketguard": {
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "lastCrawlTime": null,
+   "googleCanonical": null
+  },
+  "https://moneypot.web.app/alternatives/moneypot-vs-rocket-money": {
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "lastCrawlTime": null,
+   "googleCanonical": null
+  },
+  "https://moneypot.web.app/alternatives/moneypot-vs-ynab": {
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "lastCrawlTime": null,
+   "googleCanonical": null
+  },
+  "https://moneypot.web.app/alternatives/pocketguard-alternative": {
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "lastCrawlTime": null,
+   "googleCanonical": null
+  },
+  "https://moneypot.web.app/alternatives/rocket-money-alternative": {
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "lastCrawlTime": null,
+   "googleCanonical": null
+  },
+  "https://moneypot.web.app/alternatives/ynab-alternative": {
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "lastCrawlTime": null,
+   "googleCanonical": null
+  },
+  "https://moneypot.web.app/best/best-budget-apps-no-bank-link": {
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "lastCrawlTime": null,
+   "googleCanonical": null
+  },
+  "https://moneypot.web.app/best/best-expense-tracker-apps-iphone": {
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "lastCrawlTime": null,
+   "googleCanonical": null
+  },
+  "https://moneypot.web.app/best/best-net-worth-tracker-apps": {
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "lastCrawlTime": null,
+   "googleCanonical": null
+  },
+  "https://moneypot.web.app/best/best-receipt-scanner-expense-apps": {
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "lastCrawlTime": null,
+   "googleCanonical": null
+  },
+  "https://moneypot.web.app/for/money-app-for-couples": {
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "lastCrawlTime": null,
+   "googleCanonical": null
+  },
+  "https://moneypot.web.app/for/money-app-for-crypto-holders": {
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "lastCrawlTime": null,
+   "googleCanonical": null
+  },
+  "https://moneypot.web.app/for/money-app-for-freelancers": {
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "lastCrawlTime": null,
+   "googleCanonical": null
+  },
+  "https://moneypot.web.app/for/money-app-for-gold-investors": {
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "lastCrawlTime": null,
+   "googleCanonical": null
+  },
+  "https://moneypot.web.app/for/money-app-for-new-parents": {
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "lastCrawlTime": null,
+   "googleCanonical": null
+  },
+  "https://moneypot.web.app/for/money-app-for-nurses": {
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "lastCrawlTime": null,
+   "googleCanonical": null
+  },
+  "https://moneypot.web.app/for/money-app-for-students": {
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "lastCrawlTime": null,
+   "googleCanonical": null
+  },
+  "https://moneypot.web.app/for/money-app-for-travelers": {
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "lastCrawlTime": null,
+   "googleCanonical": null
+  },
+  "https://moneypot.web.app/guides/": {
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "lastCrawlTime": null,
+   "googleCanonical": null
+  },
+  "https://moneypot.web.app/problems/budget-app-without-subscription-paywall": {
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "lastCrawlTime": null,
+   "googleCanonical": null
+  },
+  "https://moneypot.web.app/problems/expense-tracker-without-bank-linking": {
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "lastCrawlTime": null,
+   "googleCanonical": null
+  },
+  "https://moneypot.web.app/problems/simple-budget-app-not-complicated": {
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "lastCrawlTime": null,
+   "googleCanonical": null
+  },
+  "https://moneypot.web.app/problems/stop-losing-budget-data": {
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "lastCrawlTime": null,
+   "googleCanonical": null
+  },
+  "https://moneypot.web.app/problems/track-expenses-without-typing": {
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "lastCrawlTime": null,
+   "googleCanonical": null
+  }
+ }
+}
